@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984441574510",
+    "project_id": "selltrack-d14eb",
+    "storage_bucket": "selltrack-d14eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984441574510:android:2acb95ff26878df416027f",
+        "android_client_info": {
+          "package_name": "com.example.selltrack_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhqJhq9E48lxjPuEsuDGpUHFEu3b5g_mE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

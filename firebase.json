@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "selltrack-d14eb",
+          "appId": "1:984441574510:android:2acb95ff26878df416027f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "selltrack-d14eb",
+          "configurations": {
+            "android": "1:984441574510:android:2acb95ff26878df416027f",
+            "ios": "1:984441574510:ios:7a2549d659b314a716027f",
+            "macos": "1:984441574510:ios:7a2549d659b314a716027f",
+            "web": "1:984441574510:web:4b88622a232fbc4916027f",
+            "windows": "1:984441574510:web:4c3fe86bf15e3cc316027f"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
