@@ -51,3 +51,6 @@ lib.zip
 
 # Firebase local cache
 .firebase/
+
+# macOS
+._*
